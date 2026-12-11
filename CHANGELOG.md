@@ -4,6 +4,12 @@ All notable changes to this project will be documented here. The format follows 
 
 ## [Unreleased]
 
+## [1.8.1] - 2026-12-12
+
+**Release Title:** Trusted Publishing and Dependency Refresh
+
+Contract change type: patch
+
 ### Added
 
 - A manual `Publish to npm` GitHub Actions workflow publishes a tagged release

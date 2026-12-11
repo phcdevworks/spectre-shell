@@ -1,6 +1,6 @@
 {
   "name": "@phcdevworks/spectre-shell",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "description": "@phcdevworks/spectre-shell is the application-shell foundation of the Spectre platform. It provides the shared structure, lifecycle, and integration boundaries used to build PHCDevworks applications.",
   "type": "module",
   "packageManager": "npm@12.2.3",

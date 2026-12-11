@@ -17,7 +17,7 @@ itself.
 | Project team | `project-shell` |
 | Repository role | Spectre app bootstrap shell |
 | Package/artifact | `@phcdevworks/spectre-shell` |
-| Current version/status | 1.8.0 |
+| Current version/status | 1.8.1 |
 
 ## Standard Workflow
 
