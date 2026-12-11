@@ -4,10 +4,20 @@ All notable changes to this project will be documented here. The format follows 
 
 ## [Unreleased]
 
+### Added
+
+- A manual `Publish to npm` GitHub Actions workflow publishes a tagged release
+  through npm Trusted Publishing (OIDC), so no npm token is stored. It refuses
+  to publish a version without a `v<version>` tag or one already on npm.
+
 ### Changed
 
 - Aligned the Node.js runtime floor and CI matrix with npm 12.2.2 so clean
   installs use the package manager that generated the dependency lockfile.
+- Raised the design-system dependency baselines to
+  `@phcdevworks/spectre-tokens` `^4.19.0` and `@phcdevworks/spectre-ui`
+  `^5.12.0`. Both are additive minor releases; the shell's CSS entry points
+  are unchanged.
 
 ## [1.8.0] - 2026-10-25
 

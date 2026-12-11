@@ -83,7 +83,10 @@ summary.
    Never summarize, condense, paraphrase, add to, or omit the remaining
    changelog content — `--notes` inline freeform text is never used, even for
    a short release.
-6. `npm publish` is **not** run by Codex — that stays with Bradley Potts.
+6. `npm publish` is **not** run by Codex — that stays with Bradley Potts,
+   who publishes by running the manual `Publish to npm` workflow
+   (`.github/workflows/publish.yml`) from the Actions tab once the tag is
+   pushed.
 
 ## Handoff Format
 
