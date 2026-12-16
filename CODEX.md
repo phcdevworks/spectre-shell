@@ -15,7 +15,7 @@ publish` remains a separate, manual step owned by Bradley Potts.
 Codex is now also responsible for executing git operations — commit, push,
 tag — for work Claude Code has validated and handed off in this repo, in
 addition to Codex's own documentation, release, and hygiene commits, since
-Claude Code has zero git access companywide as of 2026-08-13.
+Claude Code has read-only git access companywide as of 2026-12-12 (none from 2026-08-13).
 
 ## Entry Point
 
@@ -121,3 +121,13 @@ When guidance conflicts, resolve in this order:
 3. `AGENTS.md` - shared agent boundaries
 4. This file (`CODEX.md`) - Codex operational procedures
 5. `ROADMAP.md` / `TODO.md` - forward-looking plans, may be stale
+
+## Operating Principles
+
+1. Read `AGENTS.md` before taking any action.
+2. Keep changes scoped, conservative, and aligned with existing repository
+   patterns.
+3. Run `npm run check` before every commit; never commit a failing state.
+4. Never hand-edit generated outputs; regenerate them from source.
+5. Keep standard-owned files and sections in line with the HQ
+   `REPO_STANDARD.md` rather than diverging locally.

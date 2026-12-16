@@ -4,6 +4,25 @@ All notable changes to this project will be documented here. The format follows 
 
 ## [Unreleased]
 
+### Changed
+
+- Brought the repo to the companywide repo standard (`REPO_STANDARD.md` in both
+  HQ roots, 2026-12-15): standard `.editorconfig`, `.gitattributes`, and
+  `.claude/settings.json`, Dependabot config, and issue templates; every agent
+  guide carries the required sections; guides name Claude Code without a model
+  ID. Added `.codex/README.md` and a release-readiness playbook. Retired issue
+  templates `docs_request.md`; their standard replacements cover them.
+- Google Antigravity replaces Google Jules as the bounded automated-maintenance
+  agent (Bradley Potts, 2026-12-15), with the same scope and commit authority:
+  `JULES.md` is now `ANTIGRAVITY.md`, and every agent guide names Antigravity.
+- Claude Code now has read-only git access here, as companywide (Bradley
+  Potts, 2026-12-12): it may read status, diffs, and history, and every
+  mutating git command stays denied in the agent guides and
+  `.claude/settings.json`. Codex still executes all commits and pushes.
+- Refreshed development tooling: `eslint` `^10.17.0`, `jsdom` `^31.3.0`, and
+  `typescript-eslint` `^8.76.0`. No runtime dependency or published output
+  changes.
+
 ## [1.8.1] - 2026-12-12
 
 **Release Title:** Trusted Publishing and Dependency Refresh

@@ -3,7 +3,7 @@
 **Status:** Implemented — see `src/bootstrap.ts` (`ShellPlugin`,
 `ShellPluginContext`, `BootstrapOptions.plugins`) and the `[Unreleased]`
 CHANGELOG entry.
-**Author:** Claude Code (claude-sonnet-4-6)
+**Author:** Claude Code
 **Date:** 2026-06-02
 
 ---

@@ -15,7 +15,7 @@ If implementation is incomplete or any required check fails, keep the TODO item 
 
 **Package:** `@phcdevworks/spectre-shell`
 **Human owner:** Bradley Potts
-**Primary AI developer:** Claude Code (claude-sonnet-4-6)
+**Primary AI developer:** Claude Code
 
 `@phcdevworks/spectre-shell` is the thin bootstrap layer for Spectre apps. It
 wires a root DOM element to route definitions, starts the router, loads shared
@@ -32,17 +32,16 @@ Claude Code remains the lead implementation authority for shell behavior,
 public contracts, tests, and architecture. Resolve implementation conflicts
 by referencing this file and `package.json` exports.
 
-## Git Access — Denied
+## Git Access — Read-Only
 
-**Claude Code has zero git access in this repo, as part of a companywide
+**Claude Code has read-only git access in this repo, as part of a companywide
 policy.** Claude Code must not run `git commit`, `git push`, `git tag`, or
-any other git command — read-only or mutating — here. This supersedes the
+any other git command that changes the repository, its refs, its configuration, or a remote — here. This supersedes the
 prior commit/push/tag grant described in [AGENTS.md](AGENTS.md). OpenAI
 Codex now executes all git operations for this repo; see
 [AGENTS.md](AGENTS.md) and [CODEX.md](CODEX.md).
 
-When work is ready, Claude Code runs `npm run check`, then stops short of any
-git command and hands off to Codex (or Bradley Potts) with a summary of
+When work is ready, Claude Code runs `npm run check`, then stops short of any mutating git command and hands off to Codex (or Bradley Potts) with a summary of
 files changed and validation performed.
 
 ## Pull Request Creation

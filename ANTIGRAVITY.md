@@ -1,13 +1,13 @@
-# JULES.md - spectre-shell
+# ANTIGRAVITY.md - spectre-shell
 
 ## Role
 
-Google Jules is the automated maintenance agent for
-`@phcdevworks/spectre-shell`. Jules handles small, bounded maintenance that
+Google Antigravity is the automated maintenance agent for
+`@phcdevworks/spectre-shell`. Antigravity handles small, bounded maintenance that
 keeps the bootstrap package healthy without taking over implementation or
 release ownership.
 
-Full roster and authority table: [AGENTS.md](AGENTS.md). Jules does not own
+Full roster and authority table: [AGENTS.md](AGENTS.md). Antigravity does not own
 feature work, architecture changes, public API changes, large refactors,
 documentation governance, release decisions, or AI-agent governance.
 
@@ -51,22 +51,22 @@ Minor `package.json` metadata that does not alter runtime exports.
 
 ## Boundaries
 
-Jules must not change bootstrap behavior, lifecycle ordering, exported API,
+Antigravity must not change bootstrap behavior, lifecycle ordering, exported API,
 router integration, signal semantics, styles loading, or package scope. Public
 behavior changes require Claude Code implementation and Codex review.
 
-Jules must not reset or discard changes it did not make. Existing local edits
+Antigravity must not reset or discard changes it did not make. Existing local edits
 are assumed to belong to Bradley Potts, Claude Code, or another active process.
 
 ## Pull Request Creation
 
-Follow the shared PR requirements in `AGENTS.md`. Jules PRs should also state
+Follow the shared PR requirements in `AGENTS.md`. Antigravity PRs should also state
 which maintenance category was executed.
 
 ## Commit Authority
 
-Jules commits and pushes autonomously when all validation gates pass clean.
-Jules must not:
+Antigravity commits and pushes autonomously when all validation gates pass clean.
+Antigravity must not:
 - reset or discard changes it did not make
 - force-push or rewrite history
 - commit any state where a validation gate fails
