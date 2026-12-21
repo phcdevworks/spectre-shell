@@ -4,6 +4,12 @@ All notable changes to this project will be documented here. The format follows 
 
 ## [Unreleased]
 
+## [1.8.2] - 2026-12-21
+
+**Release Title:** Repository Standards and Dependency Refresh
+
+Contract change type: patch
+
 ### Changed
 
 - Brought the repo to the companywide repo standard (`REPO_STANDARD.md` in both
@@ -19,9 +25,12 @@ All notable changes to this project will be documented here. The format follows 
   Potts, 2026-12-12): it may read status, diffs, and history, and every
   mutating git command stays denied in the agent guides and
   `.claude/settings.json`. Codex still executes all commits and pushes.
-- Refreshed development tooling: `eslint` `^10.17.0`, `jsdom` `^31.3.0`, and
-  `typescript-eslint` `^8.76.0`. No runtime dependency or published output
-  changes.
+- Refreshed development tooling: `eslint` `^10.17.0`, `jsdom` `^31.3.0`,
+  `typescript-eslint` `^8.76.0`, and the native TypeScript compiler alias to
+  `^7.1.2`.
+- Raised the design-system dependency baselines to
+  `@phcdevworks/spectre-tokens` `^4.20.0` and `@phcdevworks/spectre-ui`
+  `^5.13.0`. The shell's public API and CSS entry points are unchanged.
 
 ## [1.8.1] - 2026-12-12
 
